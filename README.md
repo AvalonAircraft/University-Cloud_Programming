@@ -21,7 +21,7 @@ Du brauchst **nur 3 Dinge** - keine Domain, kein SSL-Zertifikat, kein Docker:
 | **AWS CLI v2** | AWS-Zugriff ueber Terminal | [docs.aws.amazon.com](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) |
 | **AWS Account** | Ziel-Account fuer das Deployment | [aws.amazon.com](https://aws.amazon.com/) |
 
-> **Rechte:** Du brauchst `AdministratorAccess` in deinem AWS-Account (fuer Uni-Projekte am einfachsten). Alternativ mindestens: VPC, EC2, ECS, ELB, CloudFront, IAM, CloudWatch, Application Auto Scaling.
+> **Rechte:** Du brauchst `AdministratorAccess` in deinem AWS-Account. Alternativ mindestens: VPC, EC2, ECS, ELB, CloudFront, IAM, CloudWatch, Application Auto Scaling.
 
 **Was du NICHT brauchst:**
 - Keine eigene Domain
@@ -32,8 +32,8 @@ Du brauchst **nur 3 Dinge** - keine Domain, kein SSL-Zertifikat, kein Docker:
 ### Installation pruefen
 
 ```bash
-terraform -version    # Muss >= 1.5 sein
-aws --version         # Muss v2.x sein
+terraform -version    
+aws --version         
 ```
 
 ---
